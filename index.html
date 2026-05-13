@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kartli Hafiza Oyunu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container py-4">
+    <div class="row justify-content-center">
+      <div class="main-column">
+        <div class="game-wrapper shadow-sm">
+          <header class="text-center mb-4">
+            <h1 class="page-title">Kartli Hafiza Oyunu</h1>
+            <p class="page-text mb-0">
+              Kartlari ac, eslesen ciftleri bul ve oyunu tamamla.
+            </p>
+          </header>
+
+          <section class="row g-3 align-items-stretch mb-4">
+            <div class="panel-column">
+              <div class="info-box h-100">
+                <span class="info-label">Hamle Sayisi</span>
+                <strong id="move-count" class="info-value">0</strong>
+              </div>
+            </div>
+            <div class="panel-column">
+              <div class="info-box h-100">
+                <span class="info-label">Sure</span>
+                <strong id="time-count" class="info-value">0 sn</strong>
+              </div>
+            </div>
+            <div class="panel-column">
+              <button id="restart-button" class="btn restart-button w-100 h-100">
+                Yeniden Baslat
+              </button>
+            </div>
+          </section>
+
+          <section class="game-board" id="game-board" aria-label="Oyun alani">
+          </section>
+
+          <p id="result-message" class="result-message text-center mt-4 mb-0"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
