@@ -2,6 +2,12 @@
 
 Harici kütüphane veya framework kullanılmadan, saf **HTML5**, **CSS3** ve **JavaScript (ES6+)** ile geliştirilmiş tarayıcı tabanlı kart eşleştirme oyunu.
 
+## Ekran Görüntüleri
+
+| Oyun İçi Görünüm | Oyun Sonu Görünümü |
+| :---: | :---: |
+| ![Oyun içi görünüm](screenshots/oyun-ekrani.png) | ![Oyun sonu görünümü](screenshots/oyun-sonu.png) |
+
 ## Özellikler
 
 - **4×4 Oyun Tahtası (8 Çift / 16 Kart):** 8 farklı emoji simgesi her oyunda Fisher-Yates algoritması ile rastgele karıştırılarak tahtaya yerleştirilir.
@@ -28,6 +34,7 @@ hafiza_kart_oyunu/
 ├── index.html                        # Sayfa iskeleti, istatistik paneli ve oyun alanı
 ├── style.css                         # Yerleşim, tema renkleri, 3B kart animasyonları ve mobil stiller
 ├── script.js                         # Kart karıştırma, eşleştirme mantığı, sayaçlar ve oyun kontrolü
+├── screenshots/                      # Oyun içi ve oyun sonu ekran görüntüleri
 └── Rapor_Kartli_Hafiza_Oyunu.docx    # Proje raporu
 ```
 
